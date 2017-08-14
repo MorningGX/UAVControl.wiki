@@ -14,6 +14,7 @@ Welcome to the UAVControl wiki!
 
 3. 
 
+roslaunch gazebo_ros empty_world.launch world_name:=$(pwd)/Tools/sitl_gazebo/worlds/iris.world
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557"
 
 4.
